@@ -1,0 +1,22 @@
+.footer {
+  display: flex; flex-direction: column; gap: 24px;
+  padding: 48px var(--page-x);
+  background: var(--neutral-dark); color: var(--neutral-light);
+}
+.footer__row {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+}
+.footer .logo__house { fill: #fff; }
+.footer .logo__inner { fill: var(--neutral-dark); }
+.footer .logo__text { color: #fff; }
+.footer__links { display: flex; flex-wrap: wrap; gap: 28px; }
+.footer__links a { color: #f1f5f9; }
+.footer__links a:hover, .footer__links a:focus-visible {
+  text-decoration: underline; text-underline-offset: 4px;
+}
+.footer__legal { font-size: 14px; color: #cbd5e1; }
+.footer :focus-visible { outline-color: #fff; }
+
+@media (max-width: 960px) {
+  .footer__row { flex-direction: column; align-items: flex-start; }
+}

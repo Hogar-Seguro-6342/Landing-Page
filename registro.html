@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta | Hogar Seguro</title>
+  <meta name="description" content="Crea tu cuenta gratuita de Hogar Seguro y empieza a monitorear tu hogar con alertas en tiempo real.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <link rel="stylesheet" href="./assets/css/footer.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="header">
+    <a class="logo" href="index.html" aria-label="Hogar Seguro, ir al inicio">
+      <svg class="logo__icon" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <path class="logo__house" d="M18 4 3 17h4v14h22V17h4L18 4Z"/>
+        <circle class="logo__inner" cx="18" cy="19" r="4"/>
+        <path class="logo__inner" d="M11 29c0-4 3-6 7-6s7 2 7 6z"/>
+      </svg>
+      <span class="logo__text">Hogar Seguro</span>
+    </a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+    <nav class="nav" id="menu-principal" aria-label="Principal">
+      <ul class="nav__links">
+        <li><a href="index.html#inicio">Propuesta de valor</a></li>
+        <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+        <li><a href="index.html#casos-de-uso">Casos de uso</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="politica-de-privacidad.html">Privacidad</a></li>
+      </ul>
+      <a class="btn btn--primary" href="registro.html" aria-current="page">Probar gratis</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <header class="page-hero">
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li aria-current="page">Crear cuenta</li>
+          </ol>
+        </nav>
+        <h1>Crea tu cuenta gratis</h1>
+        <p class="page-hero__lead">Empieza a vigilar tu hogar en minutos. No necesitas tarjeta de crédito y puedes cancelar cuando quieras.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="registro-title">
+      <div class="form-page">
+        <h2 class="visually-hidden" id="registro-title">Formulario de registro</h2>
+        <form class="form" id="registro-form">
+          <div class="form__field">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="form__field">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required>
+          </div>
+          <div class="form__field">
+            <label for="contrasena">Contraseña</label>
+            <input id="contrasena" name="contrasena" type="password" autocomplete="new-password" minlength="8" aria-describedby="contrasena-ayuda" required>
+            <p class="form__hint" id="contrasena-ayuda">Mínimo 8 caracteres, con al menos una mayúscula y un número.</p>
+          </div>
+          <div class="form__check">
+            <input id="aceptar" name="aceptar" type="checkbox" required>
+            <label for="aceptar">Acepto los <a href="terminos-y-condiciones.html" target="_blank" rel="noopener">Términos y condiciones</a> y la <a href="politica-de-privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>.</label>
+          </div>
+          <button class="btn btn--primary" type="submit">Crear cuenta</button>
+        </form>
+        <p class="form__status" id="registro-status" role="status" aria-live="polite" tabindex="-1" hidden>Tu solicitud fue registrada. Te enviaremos un correo de confirmación.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__row">
+      <a class="logo" href="index.html" aria-label="Hogar Seguro, ir al inicio">
+        <svg class="logo__icon" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <path class="logo__house" d="M18 4 3 17h4v14h22V17h4L18 4Z"/>
+          <circle class="logo__inner" cx="18" cy="19" r="4"/>
+          <path class="logo__inner" d="M11 29c0-4 3-6 7-6s7 2 7 6z"/>
+        </svg>
+        <span class="logo__text">Hogar Seguro</span>
+      </a>
+      <nav class="footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="footer__links">
+          <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+          <li><a href="politica-de-privacidad.html">Política de privacidad</a></li>
+          <li><a href="terminos-y-condiciones.html">Términos y condiciones</a></li>
+          <li><a href="mailto:contacto@hogarseguro.example">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer__legal">Hogar Seguro es una herramienta preventiva e informativa. No reemplaza a bomberos, policía ni servicios veterinarios.</p>
+    <p class="footer__legal">© 2026 Hogar Seguro</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/registro.js"></script>
+</body>
+</html>

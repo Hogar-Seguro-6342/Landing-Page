@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preguntas frecuentes | Hogar Seguro</title>
+  <meta name="description" content="Preguntas frecuentes de Hogar Seguro sobre compatibilidad de sensores, alertas, costos, cuenta y privacidad. Busca por palabra clave o filtra por categoría.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <link rel="stylesheet" href="./assets/css/footer.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="header">
+    <a class="logo" href="index.html" aria-label="Hogar Seguro, ir al inicio">
+      <svg class="logo__icon" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <path class="logo__house" d="M18 4 3 17h4v14h22V17h4L18 4Z"/>
+        <circle class="logo__inner" cx="18" cy="19" r="4"/>
+        <path class="logo__inner" d="M11 29c0-4 3-6 7-6s7 2 7 6z"/>
+      </svg>
+      <span class="logo__text">Hogar Seguro</span>
+    </a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+    <nav class="nav" id="menu-principal" aria-label="Principal">
+      <ul class="nav__links">
+        <li><a href="index.html#inicio">Propuesta de valor</a></li>
+        <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+        <li><a href="index.html#casos-de-uso">Casos de uso</a></li>
+        <li><a href="preguntas-frecuentes.html" aria-current="page">Preguntas frecuentes</a></li>
+        <li><a href="politica-de-privacidad.html">Privacidad</a></li>
+      </ul>
+      <a class="btn btn--primary" href="registro.html">Probar gratis</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <header class="page-hero">
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li aria-current="page">Preguntas frecuentes</li>
+          </ol>
+        </nav>
+        <h1>Preguntas frecuentes</h1>
+        <p class="page-hero__meta">13 preguntas organizadas en 4 categorías</p>
+        <p class="page-hero__lead">Encuentra respuestas sobre compatibilidad, alertas, costos y privacidad. Busca una palabra clave o filtra por el tema que te interesa.</p>
+        <p><a class="btn btn--primary" href="registro.html">Probar gratis</a></p>
+      </div>
+    </header>
+
+    <section class="section faq-page" aria-labelledby="faq-page-title">
+      <div class="faq-page__inner">
+        <h2 class="visually-hidden" id="faq-page-title">Buscar y filtrar preguntas frecuentes</h2>
+
+        <div class="faq-tools" role="search">
+          <label class="visually-hidden" for="faq-search">Buscar una pregunta</label>
+          <div class="faq-tools__search">
+            <input class="faq__search" id="faq-search" type="search" placeholder="Buscar una pregunta (ej. precio)" autocomplete="off">
+            <button class="btn btn--secondary" type="button" id="faq-clear" hidden>Limpiar</button>
+          </div>
+          <p class="faq-count" id="faq-count" role="status" aria-live="polite" hidden></p>
+        </div>
+
+        <nav class="faq-categories" aria-label="Filtrar preguntas por categoría">
+          <button class="filter is-active" type="button" data-category="all" aria-pressed="true">Todas <span>13</span></button>
+          <button class="filter" type="button" data-category="compatibilidad" aria-pressed="false">Compatibilidad <span>3</span></button>
+          <button class="filter" type="button" data-category="alertas" aria-pressed="false">Alertas <span>4</span></button>
+          <button class="filter" type="button" data-category="costos" aria-pressed="false">Costos y planes <span>3</span></button>
+          <button class="filter" type="button" data-category="cuenta" aria-pressed="false">Cuenta y privacidad <span>3</span></button>
+        </nav>
+
+        <div class="faq" id="faq-list">
+          <details class="faq__item" name="faq-page" data-category="compatibilidad">
+            <summary>¿Qué sensores son compatibles con Hogar Seguro?</summary>
+            <p>Trabajamos con sensores de gas, humo, temperatura, movimiento y apertura de puertas y ventanas. Puedes revisar la lista completa en la sección <a href="index.html#como-funciona">Cómo funciona</a> de la landing.</p>
+          </details>
+          <details class="faq__item" name="faq-page" data-category="compatibilidad">
+            <summary>¿Necesito un hub adicional o puedo usar mis sensores actuales?</summary>
+            <p>Hogar Seguro se conecta a sensores compatibles mediante Wi-Fi. No necesitas un hub propietario; si tu sensor usa un protocolo compatible, puedes vincularlo desde la app.</p>
+          </details>
+          <details class="faq__item" name="faq-page" data-category="compatibilidad">
+            <summary>¿Hogar Seguro funciona con internet lento?</summary>
+            <p>Sí. Las lecturas se envían en segundo plano y la app muestra la hora de la última sincronización. Si la conexión se interrumpe, recibirás una advertencia cuando vuelva.</p>
+          </details>
+
+          <details class="faq__item" name="faq-page" data-category="alertas">
+            <summary>¿Cómo me llegan las alertas?</summary>
+            <p>Recibes notificaciones push en tu celular y un correo de respaldo. Cada alerta indica el sensor, la habitación, la hora y el nivel: Normal, Advertencia o Crítica.</p>
+          </details>
+          <details class="faq__item" name="faq-page" data-category="alertas">
+            <summary>¿El movimiento de mi mascota activa una alarma?</summary>
+            <p>El modo para mascotas ajusta la sensibilidad de los sensores de movimiento y evita alertas por desplazamientos habituales. Puedes configurarlo por habitación antes de salir.</p>
+          </details>
+          <details class="faq__item" name="faq-page" data-category="alertas">
+            <summary>¿Qué pasa si no veo mi celular cuando suena una alerta?</summary>
+            <p>Puedes registrar un contacto de emergencia que recibirá un aviso si no confirmas la alerta en el tiempo que definas. También puedes activar el aviso sonoro del dispositivo.</p>
+          </details>
+          <details class="faq__item" name="faq-page" data-category="alertas">
+            <summary>¿Cómo evito las falsas alarmas?</summary>
+            <p>Ajusta los umbrales de gas y temperatura, elige el modo En casa o Fuera de casa y revisa el checklist previo al armado. La app te muestra el nivel de confianza de cada lectura.</p>
+          </details>
+
+          <details class="faq__item" name="faq-page" data-category="costos">
+            <summary>¿El plan gratuito tiene costo?</summary>
+            <p>No. El precio del plan gratuito es S/ 0 e incluye el dashboard, las alertas básicas y la vinculación de sensores compatibles.</p>
+          </details>
+          <details class="faq__item" name="faq-page" data-category="costos">
+            <summary>¿Qué incluye la suscripción mensual?</summary>
+            <p>Incluye todo lo del plan gratuito, historial ampliado de eventos, monitoreo avanzado y reportes mensuales. El precio de la suscripción se muestra antes de confirmar el pago.</p>
+          </details>
+          <details class="faq__item" name="faq-page" data-category="costos">
+            <summary>¿Puedo cancelar la suscripción cuando quiera?</summary>
+            <p>Sí. Puedes cancelar desde Ajustes. El precio no se cobra por el período siguiente y mantienes el plan gratuito.</p>
+          </details>
+
+          <details class="faq__item" name="faq-page" data-category="cuenta">
+            <summary>¿Cómo creo una cuenta?</summary>
+            <p>Ingresa a la <a href="registro.html">página de registro</a>, completa tu nombre, correo y contraseña, y acepta los términos y la política de privacidad. Recibirás un correo de confirmación.</p>
+          </details>
+          <details class="faq__item" name="faq-page" data-category="cuenta">
+            <summary>¿Cómo protegen mis datos?</summary>
+            <p>Usamos cifrado en tránsito, contraseñas protegidas y acceso limitado. Puedes leer el detalle en la <a href="politica-de-privacidad.html">Política de privacidad</a>.</p>
+          </details>
+          <details class="faq__item" name="faq-page" data-category="cuenta">
+            <summary>¿Puedo eliminar mi cuenta y mis datos?</summary>
+            <p>Sí. Escríbenos a <a href="mailto:privacidad@hogarseguro.example?subject=Eliminar%20mi%20cuenta">privacidad@hogarseguro.example</a> con el asunto "Eliminar mi cuenta". Conservaremos solo lo que la ley exija y te confirmaremos cuando termine el proceso.</p>
+          </details>
+        </div>
+
+        <p class="faq__empty" id="faq-empty" role="status" aria-live="polite" hidden>No encontramos preguntas con ese término. <a href="mailto:contacto@hogarseguro.example?subject=Consulta%20desde%20Preguntas%20frecuentes">Escribir al equipo</a>.</p>
+
+        <aside class="faq-help" aria-labelledby="faq-help-title">
+          <h2 id="faq-help-title">¿No encontraste tu respuesta?</h2>
+          <p>Escríbenos y te responderemos en un plazo máximo de 2 días hábiles. Si tu consulta trata sobre tus datos, también puedes revisar la Política de privacidad.</p>
+          <div class="faq-help__actions">
+            <a class="btn btn--primary" href="mailto:contacto@hogarseguro.example?subject=Consulta%20desde%20Preguntas%20frecuentes">Escribir al equipo</a>
+            <a class="btn btn--secondary" href="politica-de-privacidad.html">Leer la política de privacidad</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__row">
+      <a class="logo" href="index.html" aria-label="Hogar Seguro, ir al inicio">
+        <svg class="logo__icon" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <path class="logo__house" d="M18 4 3 17h4v14h22V17h4L18 4Z"/>
+          <circle class="logo__inner" cx="18" cy="19" r="4"/>
+          <path class="logo__inner" d="M11 29c0-4 3-6 7-6s7 2 7 6z"/>
+        </svg>
+        <span class="logo__text">Hogar Seguro</span>
+      </a>
+      <nav class="footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="footer__links">
+          <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+          <li><a href="politica-de-privacidad.html">Política de privacidad</a></li>
+          <li><a href="terminos-y-condiciones.html">Términos y condiciones</a></li>
+          <li><a href="mailto:contacto@hogarseguro.example">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer__legal">Hogar Seguro es una herramienta preventiva e informativa. No reemplaza a bomberos, policía ni servicios veterinarios.</p>
+    <p class="footer__legal">© 2026 Hogar Seguro</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/faq.js"></script>
+</body>
+</html>
